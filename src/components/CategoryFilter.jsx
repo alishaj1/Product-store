@@ -27,7 +27,7 @@ export function CategoryFilter() {
                 ? "bg-red-600 text-white"
                 : "text-gray-800 border"
               }`}
-            style={{ marginRight: 0 }} // ensure no right margin on buttons
+            style={{ marginRight: 0 }} 
           >
             {category}
           </button>
